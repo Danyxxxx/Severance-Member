@@ -1,0 +1,41 @@
+name: Aggiorna Membri Discord SeveranceRP
+
+on:
+  schedule:
+    # Gira automaticamente ogni 15 minuti 24/7 gratis sui server di GitHub!
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-members:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Esporta ruoli e membri da Discord
+        env:
+          DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+          DISCORD_GUILD_ID: ${{ secrets.DISCORD_GUILD_ID }}
+        run: |
+          python3 members_bot.py --config bot_config.example.json --once
+
+      - name: Commit e push automatico se cambiato
+        run: |
+          git config user.name "SeveranceRP Bot"
+          git config user.email "bot@severancerp.it"
+          git add members.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Auto-update membri & ruoli Discord"
+            git push
+          else
+            echo "Nessuna modifica ai membri, skip commit."
+          fi
