@@ -1,0 +1,38 @@
+{
+  "guild_id": "INSERISCI_ID_SERVER_DISCORD",
+  "bot_token": "",
+  "staff_roles": [
+    { "id": "owner",          "match": ["Owner"],          "title": "OWNER",          "color": "#E91E63" },
+    { "id": "co_owner",       "match": ["Co-Owner"],       "title": "CO-OWNER",       "color": "#F1C40F" },
+    { "id": "admin",          "match": ["Admin"],          "title": "ADMIN",          "color": "#E74C3C" },
+    { "id": "lead_developer", "match": ["Lead Developer"], "title": "LEAD DEVELOPER", "color": "#F39C12" },
+    { "id": "developer",      "match": ["Developer"],      "title": "DEVELOPER",      "color": "#2ECC71" },
+    { "id": "moderatore",     "match": ["Moderatore"],     "title": "MODERATORI",     "color": "#3498DB" },
+    { "id": "game_master",    "match": ["Game Master"],    "title": "GAME MASTER",    "color": "#27AE60" },
+    { "id": "builder",        "match": ["Builder"],        "title": "BUILDER",        "color": "#F1C40F" },
+    { "id": "helper",         "match": ["Helper"],         "title": "HELPER",         "color": "#1ABC9C" },
+    { "id": "staff",          "match": ["STAFF"],          "title": "STAFF",          "color": "#E91E63" }
+  ],
+  "booster_role_names": ["Server Booster"],
+  "member_role_name": "Membro",
+  "member_role_id": "",
+  "exclude_role_names": ["No Crediti", "BOT", "Staff Access", "."],
+  "exclude_role_ids": [],
+  "exclude_names": [],
+  "announcements": [
+    "Benvenuto su SeveranceRP - Roleplay Apocalisse Zombie!",
+    "Tieni premuto [V] in gioco per controllare temperatura e battito sul Bio-Watch 3D.",
+    "Equipaggia uno zaino sulle spalle per sbloccare tutto lo spazio dell'inventario.",
+    "Usa il GPS tattico in mano per orientarti tra le zone esplorate."
+  ],
+  "output_path": "members.json",
+  "refresh_minutes": 5,
+  "max_names": 2000,
+  "serve_port": 0,
+  "serve_bind": "0.0.0.0",
+  "github_repo": "Danyxxxx/Severance-Member",
+  "github_branch": "main",
+  "github_path": "members.json",
+  "github_token": "",
+  "git_auto_push": false
+}
