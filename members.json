@@ -1,13 +1,70 @@
 {
- "updated": 1794896307,
- "role": "Membro",
- "count": 6,
- "members": [
-  "EnergyPaolo",
-  "funky ehh",
-  "HaPpY",
-  "moon",
-  "Recras",
-  "Topo_gigioelrico"
- ]
+  "updated": 1798203724,
+  "guild": "Severance RP",
+  "role": "Membro",
+  "total_members": 18,
+  "discord_total_with_bots": 25,
+  "online_members": 9,
+  "staff_count": 8,
+  "booster_count": 0,
+  "community_count": 9,
+  "count": 17,
+  "sections": [
+    {
+      "id": "owner",
+      "title": "OWNER",
+      "color": "#E91E63",
+      "count": 3,
+      "members": [
+        "Gabbone",
+        "Owner Danyx",
+        "Owner Mafio"
+      ]
+    },
+    {
+      "id": "developer",
+      "title": "DEVELOPER",
+      "color": "#AEE233",
+      "count": 1,
+      "members": [
+        "Dev mafino"
+      ]
+    },
+    {
+      "id": "game_master",
+      "title": "GAME MASTER",
+      "color": "#0DC34D",
+      "count": 1,
+      "members": [
+        "GM Black"
+      ]
+    },
+    {
+      "id": "builder",
+      "title": "BUILDER",
+      "color": "#F1C40F",
+      "count": 3,
+      "members": [
+        "Builder Happy",
+        "Builder Moon",
+        "Builder Nicho"
+      ]
+    }
+  ],
+  "members": [
+    "Alemart",
+    "blatant.exe",
+    "Cc47_z",
+    "funky ehh",
+    "lucappino",
+    "oyopurple",
+    "PeS",
+    "Recras",
+    "Topo-gigio"
+  ],
+  "announcements": [
+    "Benvenuto su SeveranceRP - Roleplay Apocalisse Zombie!",
+    "Tieni premuto [V] in gioco per controllare temperatura e battito sul Bio-Watch 3D.",
+    "Equipaggia uno zaino sulle spalle per sbloccare tutto lo spazio dell'inventario."
+  ]
 }
