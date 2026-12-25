@@ -1,10 +1,10 @@
 {
-  "updated": 1798203724,
+  "updated": 1798203964,
   "guild": "Severance RP",
   "role": "Membro",
   "total_members": 18,
   "discord_total_with_bots": 25,
-  "online_members": 9,
+  "online_members": 10,
   "staff_count": 8,
   "booster_count": 0,
   "community_count": 9,
@@ -65,6 +65,7 @@
   "announcements": [
     "Benvenuto su SeveranceRP - Roleplay Apocalisse Zombie!",
     "Tieni premuto [V] in gioco per controllare temperatura e battito sul Bio-Watch 3D.",
-    "Equipaggia uno zaino sulle spalle per sbloccare tutto lo spazio dell'inventario."
+    "Equipaggia uno zaino sulle spalle per sbloccare tutto lo spazio dell'inventario.",
+    "Usa il GPS tattico in mano per orientarti tra le zone esplorate."
   ]
 }
